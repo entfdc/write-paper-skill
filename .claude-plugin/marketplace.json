@@ -1,0 +1,22 @@
+{
+  "name": "write-paper-skills",
+  "owner": {
+    "name": "User",
+    "email": "user@example.com"
+  },
+  "metadata": {
+    "description": "Academic paper writing skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "write-paper-skills",
+      "description": "Collection of skills for academic paper writing, including topic selection, innovation mining, experiment design, manuscript drafting, and submission guidance",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/write-paper.md"
+      ]
+    }
+  ]
+}
